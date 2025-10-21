@@ -2,6 +2,8 @@
 
 ## Submission for "04 - General Design Skills"
 
+### Cyberium
+
 PNG:
 <img width="1920" height="1080" alt="cyberium (1)" src="https://github.com/user-attachments/assets/8a70cf67-c310-478b-b62a-d3b2a8935be8" />
 
